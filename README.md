@@ -62,6 +62,7 @@ Contact cards, directions, a map, a virtual tour and the branch gallery.
 - Announcements are ordinary posts; the featured image of each post becomes a slide.
 - The school's existing appointment, camp and job application forms stay in WordPress, and old addresses redirect to the new pages.
 - Fully responsive from 360 px, with page titles, descriptions and share images for every page.
+- **Stack:** WordPress (block theme with `theme.json`, block patterns and template parts, no page builder), hand-written CSS and vanilla JavaScript, Google Fonts (Inter), WebP images. The design was first built and approved as a static HTML/CSS/JS site, then turned into the theme.
 
 ## Status
 
